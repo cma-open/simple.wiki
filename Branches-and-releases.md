@@ -8,6 +8,7 @@ Releases
 
 Refs
 - https://github.com/pypa/setuptools_scm/
+- https://semver.org/
 - https://pypi.org/project/calver/
 - https://packaging.python.org/en/latest/tutorials/packaging-projects/
 - https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes
